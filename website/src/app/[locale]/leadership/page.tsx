@@ -95,7 +95,7 @@ export default function LeadershipPage() {
   .founder-title { font-family: var(--font-condensed); font-size: 13px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--silver-light); margin-bottom: 32px; }
   .founder-bio { font-size: 16px; font-weight: 300; line-height: 1.9; color: rgba(255,255,255,0.6); }
   .founder-quote {
-    font-family: var(--font-display); font-size: 22px; font-weight: 400; font-style: italic;
+    font-family: var(--font-display); font-size: 22px; font-weight: 400; font-style: normal;
     color: rgba(255,255,255,0.85); line-height: 1.5;
     border-left: 3px solid var(--silver-light); padding-left: 24px; margin: 32px 0;
   }
@@ -140,7 +140,7 @@ export default function LeadershipPage() {
   .board-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; margin-top: 40px; }
   .board-card { background: var(--dark-2); padding: 32px 24px 28px; border: 1px solid rgba(255,255,255,0.06); transition: transform 0.3s, border-color 0.3s; }
   .board-card:hover { transform: translateY(-3px); border-color: rgba(255,255,255,0.18); }
-  .board-avatar { width: 90px; height: 90px; border-radius: 50%;
+  .board-avatar { width: 90px; height: 90px; border-radius: 0;
     overflow: hidden;
     background: var(--dark-3); border: 2px solid rgba(255,255,255,0.15);
     display: flex; align-items: center; justify-content: center; margin-bottom: 20px;
@@ -154,7 +154,7 @@ export default function LeadershipPage() {
   .cta-band { padding: 100px 60px; background: var(--green); }
   .cta-band-inner { max-width: 1300px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
   .cta-band h2 { font-family: var(--font-display); font-size: clamp(32px, 4vw, 56px); font-weight: 700; color: var(--white); }
-  .cta-band h2 em { font-style: italic; color: var(--silver-light); }
+  .cta-band h2 em { font-style: normal; color: var(--silver-light); }
   .btn-primary { font-family:var(--font-condensed); font-size:13px; font-weight:600; letter-spacing:0.15em; text-transform:uppercase; color:var(--dark); background:var(--silver-light); padding:18px 48px; text-decoration:none; display:inline-block; white-space:nowrap; transition: background 0.2s; }
   .btn-primary:hover { background: var(--white); }
 

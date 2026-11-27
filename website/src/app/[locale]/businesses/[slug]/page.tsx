@@ -31,7 +31,7 @@ export default async function BusinessMicrosite({ params }: { params: Promise<{ 
           <p className="text-xl text-slate-300 max-w-2xl mb-8">
             Detailed overview of our {data.title} division. Content managed dynamically via Sveltia CMS.
           </p>
-          <div className="inline-flex flex-col bg-card/10 backdrop-blur-md border border-white/10 rounded-xl p-6">
+          <div className="inline-flex flex-col bg-card/10 backdrop-blur-md border border-white/10 rounded-none p-6">
             <span className="text-3xl font-bold text-primary mb-1">{data.metric}</span>
             <span className="text-sm text-slate-300 uppercase tracking-wider">{data.metricLabel}</span>
           </div>
@@ -48,7 +48,7 @@ export default async function BusinessMicrosite({ params }: { params: Promise<{ 
               It details the strategic importance of the division, the regional reach, and the operational capacity.
             </p>
           </div>
-          <div className="bg-muted rounded-2xl flex items-center justify-center p-8 border border-border">
+          <div className="bg-muted rounded-none flex items-center justify-center p-8 border border-border">
             <span className="text-muted-foreground font-medium">Supply Chain Flowchart Placeholder</span>
           </div>
         </div>
@@ -58,7 +58,7 @@ export default async function BusinessMicrosite({ params }: { params: Promise<{ 
            <h2 className="text-3xl font-extrabold uppercase mb-8">Product Categories</h2>
            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
              {[1,2,3,4].map(i => (
-               <div key={i} className="aspect-square bg-card rounded-2xl border border-border flex items-center justify-center hover:border-primary transition-colors cursor-pointer">
+               <div key={i} className="aspect-square bg-card rounded-none border border-border flex items-center justify-center hover:border-primary transition-colors cursor-pointer">
                  <span className="text-muted-foreground">Category {i}</span>
                </div>
              ))}
@@ -66,7 +66,7 @@ export default async function BusinessMicrosite({ params }: { params: Promise<{ 
         </div>
         
         {/* CTA */}
-        <div className="bg-primary/5 rounded-3xl p-12 border border-primary/10 text-center max-w-4xl mx-auto">
+        <div className="bg-primary/5 rounded-none p-12 border border-primary/10 text-center max-w-4xl mx-auto">
           <h2 className="text-3xl font-extrabold uppercase mb-4">Partner with {data.title}</h2>
           <p className="text-muted-foreground text-lg mb-8 max-w-xl mx-auto">
             Join our distribution network or become a supplier. We are constantly expanding our portfolio to serve Africa better.

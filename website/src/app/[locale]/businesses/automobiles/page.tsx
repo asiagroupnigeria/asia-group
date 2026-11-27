@@ -33,11 +33,8 @@ export default function AutomobilesPage() {
   .sub-hero-overlay { position:absolute; inset:0; background:linear-gradient(to top, rgba(10,10,10,1) 0%, rgba(10,10,10,0.4) 60%, transparent 100%); }
   .sub-hero-content { position:relative; z-index:2; padding:80px 60px; max-width:1300px; margin:0 auto; width:100%; }
   h1 { font-family:var(--font-display); font-size:clamp(48px,6vw,88px); font-weight:800; line-height:1.0; color:var(--white); max-width:800px; text-transform:uppercase; }
-  h1 em { font-style:italic; color:var(--text-muted); }
+  h1 em { font-style: normal; color:var(--text-muted); }
   .sub-hero-desc { font-size:17px; font-weight:300; line-height:1.85; color:rgba(255,255,255,0.6); max-width:580px; margin-top:24px; }
-  .section-tag { font-family:var(--font-condensed); font-size:11px; font-weight:600; letter-spacing:0.3em; text-transform:uppercase; color:var(--text-muted); display:flex; align-items:center; gap:12px; margin-bottom:20px; }
-  .section-tag::before { content:''; display:block; width:30px; height:1px; background:var(--text-muted); }
-
   /* BRANDS */
   .brands-section { padding:120px 60px; background:var(--bg-card); }
   .brands-inner { max-width:1300px; margin:0 auto; }
@@ -65,7 +62,7 @@ export default function AutomobilesPage() {
   .products-section { padding:120px 60px; background:var(--bg-main); }
   .products-inner { max-width:1300px; margin:0 auto; }
   .vehicles-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(360px, 1fr)); gap:24px; margin-top:60px; }
-  .vehicle-card { background:var(--bg-card); border:1px solid var(--border-color); border-radius:0; overflow:hidden; display:flex; flex-direction:column; transition:all .3s; }
+  .vehicle-card { background:var(--bg-card); border:1px solid var(--border-color); border-radius: 0; overflow:hidden; display:flex; flex-direction:column; transition:all .3s; }
   .vehicle-card:hover { transform:translateY(-4px); box-shadow:0 12px 30px rgba(0,0,0,0.2); border-color:rgba(76,175,80,0.4); }
   .vehicle-img {
     aspect-ratio: 16/9;
@@ -95,7 +92,7 @@ export default function AutomobilesPage() {
   .clients-section { padding:120px 60px; background:var(--bg-card); }
   .clients-inner { max-width:1300px; margin:0 auto; display:grid; grid-template-columns:1fr 1.2fr; gap:80px; align-items:start; }
   .clients-content h2 { font-family:var(--font-display); font-size:clamp(32px,4vw,52px); font-weight:800; color:var(--text-main); line-height:1.1; text-transform:uppercase; }
-  .clients-content h2 em { font-style:italic; color:var(--text-muted); }
+  .clients-content h2 em { font-style: normal; color:var(--text-muted); }
   .clients-content p { font-size:15px; font-weight:300; line-height:1.85; color:rgba(0,0,0,0.55); margin-top:16px; }
   .client-sectors { margin-top:36px; display:flex; flex-direction:column; gap:0; border:1px solid rgba(0,0,0,0.06); }
   .client-sector { display:flex; align-items:center; gap:20px; padding:20px 24px; border-bottom:1px solid rgba(0,0,0,0.04); }
@@ -112,7 +109,7 @@ export default function AutomobilesPage() {
   .cta-band { padding:100px 60px; background:var(--bg-muted); border-top:1px solid rgba(0,0,0,0.04); }
   .cta-band-inner { max-width:1300px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:40px; flex-wrap:wrap; }
   .cta-band h2 { font-family:var(--font-display); font-size:clamp(32px,4vw,52px); font-weight:800; color:var(--text-main); text-transform:uppercase; }
-  .cta-band h2 em { font-style:italic; color:var(--text-muted); }
+  .cta-band h2 em { font-style: normal; color:var(--text-muted); }
   .btn-primary { font-family:var(--font-condensed); font-size:13px; font-weight:600; letter-spacing:0.15em; text-transform:uppercase; color:var(--bg-main); background:var(--text-muted); padding:18px 48px; text-decoration:none; display:inline-block; white-space:nowrap; transition:background 0.2s; }
   .btn-primary:hover { background:var(--text-main); }
   .footer-mini { background:var(--black); border-top:1px solid rgba(255,255,255,0.06); padding:32px 60px; display:flex; align-items:center; justify-content:space-between; }

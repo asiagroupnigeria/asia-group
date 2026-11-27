@@ -24,12 +24,11 @@ export default function BeveragesPage() {
     .overview-video{width:100%;height:100%;object-fit:cover;display:block;border:0;background:#000;}
   .sub-hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,10,1) 0%,rgba(10,10,10,0.4) 60%,transparent 100%);}
   .sub-hero-content{position:relative;z-index:2;padding:80px 60px;max-width:1300px;margin:0 auto;width:100%;}
-  h1{font-family:var(--font-display);font-size:clamp(48px,6vw,88px);font-weight:800;line-height:1.0;color:var(--white);max-width:800px;text-transform:uppercase;}h1 em{font-style:italic;color:var(--text-muted);}
+  h1{font-family:var(--font-display);font-size:clamp(48px,6vw,88px);font-weight:800;line-height:1.0;color:var(--white);max-width:800px;text-transform:uppercase;}h1 em{font-style: normal;color:var(--text-muted);}
   .sub-hero-desc{font-size:17px;font-weight:300;line-height:1.85;color:rgba(255,255,255,0.6);max-width:580px;margin-top:24px;}
-  .section-tag{font-family:var(--font-condensed);font-size:11px;font-weight:600;letter-spacing:0.3em;text-transform:uppercase;color:var(--text-muted);display:flex;align-items:center;gap:12px;margin-bottom:20px;}.section-tag::before{content:'';display:block;width:30px;height:1px;background:var(--text-muted);}
   .content-section{padding:120px 60px;background:var(--bg-card);}
   .content-inner{max-width:1300px;margin:0 auto;}
-  h2{font-family:var(--font-display);font-size:clamp(32px,4vw,52px);font-weight:800;color:var(--text-main);line-height:1.1;margin-bottom:16px;text-transform:uppercase;}h2 em{font-style:italic;color:var(--text-muted);}
+  h2{font-family:var(--font-display);font-size:clamp(32px,4vw,52px);font-weight:800;color:var(--text-main);line-height:1.1;margin-bottom:16px;text-transform:uppercase;}h2 em{font-style: normal;color:var(--text-muted);}
   /* Headings on dark sections should be light for contrast */
   .content-section[style*="background:var(--dark)"] h2,
   section[style*="background:var(--dark)"] h2,
@@ -42,14 +41,14 @@ export default function BeveragesPage() {
   .overview-visual{aspect-ratio:4/3;background:var(--bg-muted);border:1px solid rgba(0,0,0,0.06);display:flex;align-items:center;justify-content:center;}
   .overview-visual p{font-family:var(--font-condensed);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:rgba(0,0,0,0.15);text-align:center;padding:20px;}
   .brands-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px;}
-  .brand-card{background:var(--bg-main);padding:36px 30px;border:1px solid var(--border-color);border-radius:0;display:flex;flex-direction:column;transition:all .3s;}
+  .brand-card{background:var(--bg-main);padding:36px 30px;border:1px solid var(--border-color);border-radius: 0;display:flex;flex-direction:column;transition:all .3s;}
   .brand-card:hover{background:var(--bg-muted);transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,0.25);border-color:rgba(76,175,80,0.4);}
-  .brand-logo-wrap{height:110px;width:100%;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:0;padding:16px 28px;margin-bottom:24px;border:1px solid rgba(0,0,0,0.06);}
+  .brand-logo-wrap{height:110px;width:100%;display:flex;align-items:center;justify-content:center;background:#fff;border-radius: 0;padding:16px 28px;margin-bottom:24px;border:1px solid rgba(0,0,0,0.06);}
   .brand-logo{max-height:75px;max-width:200px;width:auto;object-fit:contain;display:block;}
   .brand-name{font-family:var(--font-condensed);font-size:18px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:var(--text-main);margin-bottom:8px;}
   .brand-parent{font-family:var(--font-condensed);font-size:11px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:12px;}
   .brand-desc{font-size:13px;line-height:1.7;color:rgba(0,0,0,0.45);font-weight:300;}
-  .placeholder-note{font-size:12px;color:rgba(0,0,0,0.2);font-style:italic;margin-top:8px;}
+  .placeholder-note{font-size:12px;color:rgba(0,0,0,0.2);font-style: normal;margin-top:8px;}
   .clients-section{padding:120px 60px;background:var(--bg-main);}
   .client-types{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:rgba(0,0,0,0.04);margin-top:60px;}
   .client-type{background:var(--bg-card);padding:36px 28px;}

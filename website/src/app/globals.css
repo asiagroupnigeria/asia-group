@@ -67,7 +67,7 @@
   --border: var(--border-color);
   --input: rgba(255, 255, 255, 0.08);
   --ring: var(--silver-light);
-  --radius: 0rem;
+  --radius: 0px;
 }
 
 /* Tailwind theme mapping */
@@ -94,9 +94,9 @@
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
   --color-destructive: var(--destructive);
-  --radius-lg: var(--radius);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-sm: calc(var(--radius) - 4px);
+  --radius-lg: 0px;
+  --radius-md: 0px;
+  --radius-sm: 0px;
 
   @keyframes accordion-down {
     from {
@@ -400,7 +400,7 @@ body {
 }
 
 .display-title em {
-  font-style: italic;
+  font-style: normal;
   color: var(--text-muted);
 }
 
@@ -420,7 +420,7 @@ body {
 }
 
 .section-title em {
-  font-style: italic;
+  font-style: normal;
   color: var(--text-muted);
 }
 
@@ -975,7 +975,7 @@ a.footer__link {
 }
 
 .hero__title em {
-  font-style: italic;
+  font-style: normal;
   color: var(--text-muted);
 }
 
@@ -3101,7 +3101,7 @@ textarea.form-control {
 .article-hero-content { position: relative; z-index: 2; padding: 60px 60px 80px; max-width: 900px; width: 100%; margin: 0 auto; }
 .article-hero-content .breadcrumb a { color: var(--green-light); }
 .article-hero-content .article-title { font-family: var(--font-display); font-size: clamp(32px,5vw,64px); font-weight: 300; line-height: 1.1; color: #fff; margin-bottom: 24px; }
-.article-hero-content .article-title em { font-style: italic; color: var(--green-light); }
+.article-hero-content .article-title em { font-style: normal; color: var(--green-light); }
 .article-hero-content .article-meta { color: rgba(255,255,255,0.7); }
 
 .article-body-wrap { padding: 80px 60px; background: var(--bg-main); }
@@ -3358,4 +3358,72 @@ textarea.form-control {
   .csr-inner { grid-template-columns: 1fr; gap: 48px; }
   .exp-header { grid-template-columns: 1fr; gap: 32px; }
   .exp-phases { grid-template-columns: 1fr; }
+}
+
+
+/* ============================================================
+   ARCHITECTURAL CRISP DESIGN SYSTEM: Zero border radius on squared elements
+   ============================================================ */
+button,
+input,
+textarea,
+select,
+.btn,
+.btn--primary,
+.btn--outline,
+.btn-primary,
+.card,
+.subsidiary-card,
+.subsidiary-card--promo,
+.product-card,
+.product-item,
+.vehicle-card,
+.category-card,
+.brand-card,
+.pillar-card,
+.loc-card,
+.news-card,
+.value-box,
+.freight-card,
+.cert-card,
+.exec-card,
+.overview-card-visual,
+.logistics-visual,
+.gallery-item,
+.hero-chip,
+.brand-tag,
+.product-tag,
+.brand-logo-wrap,
+.cat-card,
+.why-card,
+.stockist-card,
+.overview-reg-badge,
+.vehicle-badge,
+.filter-btn,
+.cat-btn,
+.number-item {
+  border-radius: 0 !important;
+}
+
+/* Remove all eyebrows and section tags site-wide */
+.section-tag,
+.eyebrow,
+.hero-eyebrow,
+.hero__eyebrow,
+.hero__eyebrow-line,
+.partners-eyebrow,
+.partners-eyebrow-line {
+  display: none !important;
+}
+
+/* Non-italicized section titles */
+.section-title em,
+.display-title em,
+.hero__title em,
+.sub-hero-title em,
+.article-title em,
+h1 em,
+h2 em,
+h3 em {
+  font-style: normal !important;
 }

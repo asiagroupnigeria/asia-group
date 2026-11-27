@@ -190,7 +190,7 @@ export default function AgriculturePage() {
     text-shadow: 0 4px 20px rgba(0,0,0,0.8);
     text-transform: uppercase;
   }
-  .sub-hero-title em { font-style: italic; color: #81C784; }
+  .sub-hero-title em { font-style: normal; color: #81C784; }
   .sub-hero-desc {
     font-size: 17px; font-weight: 300; line-height: 1.85;
     color: rgba(255,255,255,0.85); max-width: 680px; margin-top: 24px;
@@ -202,25 +202,19 @@ export default function AgriculturePage() {
   .hero-chip {
     background: rgba(255,255,255,0.08); backdrop-filter: blur(8px);
     border: 1px solid rgba(255,255,255,0.2);
-    padding: 8px 16px; border-radius: 4px;
+    padding: 8px 16px; border-radius: 0;
     color: #FFFFFF; font-family: var(--font-condensed);
     font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
   }
   .hero-chip strong { color: #81C784; margin-right: 6px; }
 
   /* GENERAL SECTIONS */
-  .section-tag {
-    font-family: var(--font-condensed); font-size: 11px; font-weight: 600;
-    letter-spacing: 0.3em; text-transform: uppercase; color: var(--text-muted);
-    display: flex; align-items: center; gap: 12px; margin-bottom: 20px;
-  }
-  .section-tag::before { content:''; display:block; width:30px; height:1px; background: var(--text-muted); }
   .section-title {
     font-family: var(--font-display); font-size: clamp(32px, 4vw, 52px);
     font-weight: 800; line-height: 1.1; color: var(--text-main); margin-bottom: 24px;
     text-transform: uppercase;
   }
-  .section-title em { font-style: italic; color: var(--text-muted); }
+  .section-title em { font-style: normal; color: var(--text-muted); }
 
   /* OVERVIEW */
   .overview-section { padding: 120px 60px; background: var(--bg-card); }
@@ -228,20 +222,20 @@ export default function AgriculturePage() {
   .overview-text { font-size: 15px; font-weight: 300; line-height: 1.85; color: rgba(0,0,0,0.6); }
   .overview-text p + p { margin-top: 18px; }
   .values-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px; }
-  .value-box { background: var(--bg-main); border: 1px solid var(--border-color); padding: 18px 20px; border-radius: 4px; }
+  .value-box { background: var(--bg-main); border: 1px solid var(--border-color); padding: 18px 20px; border-radius: 0; }
   .value-box h4 { font-family: var(--font-condensed); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green); margin-bottom: 6px; }
   .value-box p { font-size: 12px; line-height: 1.6; color: var(--text-muted); }
 
   .overview-card-visual {
     background: var(--bg-main); border: 1px solid var(--border-color);
-    padding: 36px; border-radius: 6px; box-shadow: 0 16px 36px rgba(0,0,0,0.06);
+    padding: 36px; border-radius: 0; box-shadow: 0 16px 36px rgba(0,0,0,0.06);
     display: flex; flex-direction: column; align-items: center; text-align: center;
   }
   .overview-logo { max-width: 260px; height: auto; margin-bottom: 24px; }
   .overview-reg-badge {
     background: #0E3A26; color: #FFFFFF; font-family: var(--font-condensed);
     font-size: 13px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
-    padding: 8px 20px; border-radius: 30px; margin-bottom: 20px; display: inline-block;
+    padding: 8px 20px; border-radius: 0; margin-bottom: 20px; display: inline-block;
   }
 
   /* PILLARS */
@@ -284,7 +278,7 @@ export default function AgriculturePage() {
   .product-tag {
     font-family: var(--font-condensed); font-size: 10px; font-weight: 700;
     letter-spacing: 0.12em; text-transform: uppercase; background: rgba(76, 175, 80, 0.12);
-    color: #2E7D32; padding: 4px 10px; border-radius: 2px;
+    color: #2E7D32; padding: 4px 10px; border-radius: 0;
   }
   .product-name { font-family: var(--font-condensed); font-size: 20px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-main); margin-bottom: 8px; }
   .product-pack { font-family: var(--font-body); font-size: 13px; font-weight: 600; color: #4CAF50; margin-bottom: 14px; }
@@ -294,14 +288,14 @@ export default function AgriculturePage() {
   .logistics-section { padding: 120px 60px; background: #0E3A26; color: #FFFFFF; position: relative; overflow: hidden; }
   .logistics-inner { max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
   .logistics-content h2 { font-family: var(--font-display); font-size: clamp(32px, 4vw, 52px); font-weight: 800; text-transform: uppercase; line-height: 1.1; margin-bottom: 24px; color: #FFFFFF; }
-  .logistics-content h2 em { font-style: italic; color: #81C784; }
+  .logistics-content h2 em { font-style: normal; color: #81C784; }
   .logistics-content p { font-size: 15px; font-weight: 300; line-height: 1.85; color: rgba(255,255,255,0.75); }
   .freight-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 36px; }
-  .freight-card { background: rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.15); padding: 28px 24px; border-radius: 4px; }
+  .freight-card { background: rgba(0,0,0,0.25); border: 1px solid rgba(255,255,255,0.15); padding: 28px 24px; border-radius: 0; }
   .freight-card h3 { font-family: var(--font-condensed); font-size: 16px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #81C784; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
   .freight-stat { font-family: var(--font-display); font-size: 32px; font-weight: 800; color: #FFFFFF; line-height: 1; margin-bottom: 6px; }
   .freight-note { font-size: 12px; color: rgba(255,255,255,0.65); line-height: 1.5; }
-  .logistics-visual { position: relative; border-radius: 6px; overflow: hidden; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 20px 40px rgba(0,0,0,0.35); }
+  .logistics-visual { position: relative; border-radius: 0; overflow: hidden; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 20px 40px rgba(0,0,0,0.35); }
   .logistics-visual img { width: 100%; height: auto; display: block; }
 
   /* DIPLOMATIC & BILATERAL */
@@ -310,7 +304,7 @@ export default function AgriculturePage() {
   .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 50px; }
   .gallery-item {
     background: var(--bg-card); border: 1px solid var(--border-color);
-    overflow: hidden; border-radius: 4px; display: flex; flex-direction: column;
+    overflow: hidden; border-radius: 0; display: flex; flex-direction: column;
   }
   .gallery-item img { width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block; }
   .gallery-caption { padding: 20px; font-size: 13px; line-height: 1.6; color: var(--text-muted); font-weight: 400; flex-grow: 1; }
@@ -322,13 +316,13 @@ export default function AgriculturePage() {
   .exec-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 50px; }
   .exec-card {
     background: var(--bg-main); border: 1px solid var(--border-color);
-    border-radius: 4px; overflow: hidden; text-align: center;
+    border-radius: 0; overflow: hidden; text-align: center;
     padding: 36px 24px 28px; display: flex; flex-direction: column; align-items: center;
     transition: transform 0.3s ease;
   }
   .exec-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,0.08); }
   .exec-avatar {
-    width: 120px; height: 120px; border-radius: 50%;
+    width: 120px; height: 120px; border-radius: 0;
     object-fit: cover; margin-bottom: 20px; border: 3px solid #81C784;
     background: #E8F5E9;
   }
@@ -340,7 +334,7 @@ export default function AgriculturePage() {
   .cert-section { padding: 100px 60px; background: var(--bg-main); border-top: 1px solid var(--border-color); }
   .cert-inner { max-width: 1300px; margin: 0 auto; }
   .cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 40px; }
-  .cert-card { background: var(--bg-card); border: 1px solid var(--border-color); padding: 20px 24px; display: flex; align-items: center; gap: 16px; border-radius: 4px; }
+  .cert-card { background: var(--bg-card); border: 1px solid var(--border-color); padding: 20px 24px; display: flex; align-items: center; gap: 16px; border-radius: 0; }
   .cert-icon { font-size: 24px; color: var(--green); }
   .cert-name { font-family: var(--font-condensed); font-size: 15px; font-weight: 700; text-transform: uppercase; color: var(--text-main); }
   .cert-note { font-size: 12px; color: var(--text-muted); }
@@ -410,7 +404,6 @@ export default function AgriculturePage() {
       <section className="overview-section">
         <div className="overview-inner">
           <div className="overview-left">
-            <div className="section-tag">Corporate Profile</div>
             <h2 className="section-title">
               Bridging African Wealth<br /><em>To Global Markets</em>
             </h2>
@@ -462,7 +455,6 @@ export default function AgriculturePage() {
       {/* FIVE STRATEGIC PILLARS */}
       <section className="pillars-section">
         <div className="pillars-inner">
-          <div className="section-tag">Business Architecture</div>
           <h2 className="section-title">
             Five Strategic Sectors<br /><em>Of Operational Excellence</em>
           </h2>
@@ -481,7 +473,6 @@ export default function AgriculturePage() {
       {/* COMMODITIES & EXPORT SPECIFICATIONS */}
       <section className="products-section">
         <div className="products-inner">
-          <div className="section-tag">Export Portfolio</div>
           <h2 className="section-title">
             Standardized Commodities<br /><em>Packaged For Export</em>
           </h2>
@@ -511,7 +502,6 @@ export default function AgriculturePage() {
       <section className="logistics-section">
         <div className="logistics-inner">
           <div className="logistics-content">
-            <div className="section-tag" style={{ color: '#A5D6A7' }}>Global Supply Chain</div>
             <h2>
               Integrated Logistics<br /><em>Air & Ocean Cargo</em>
             </h2>
@@ -549,7 +539,6 @@ export default function AgriculturePage() {
       {/* SAUDI-NIGERIA BILATERAL DIPLOMATIC TRADE */}
       <section className="bilateral-section">
         <div className="bilateral-inner">
-          <div className="section-tag">International Relations</div>
           <h2 className="section-title">
             Strengthening Bilateral Ties<br /><em>With Saudi Arabia</em>
           </h2>
@@ -597,7 +586,6 @@ export default function AgriculturePage() {
       {/* EXECUTIVE LEADERSHIP */}
       <section className="leadership-section">
         <div className="leadership-inner">
-          <div className="section-tag">Executive Leadership</div>
           <h2 className="section-title">
             Experienced Governance<br /><em>Leading Expansion</em>
           </h2>
@@ -618,7 +606,6 @@ export default function AgriculturePage() {
       {/* REGULATORY LICENSES & ACCREDITATIONS */}
       <section className="cert-section">
         <div className="cert-inner">
-          <div className="section-tag">Compliance & Standardization</div>
           <h2 className="section-title">
             Registered & Licensed<br /><em>Regulatory Authorities</em>
           </h2>
@@ -643,7 +630,6 @@ export default function AgriculturePage() {
       {/* LOCATIONS & OPERATIONS HUBS */}
       <section className="locations-section" style={{ padding: '120px 60px', background: 'var(--bg-main)' }}>
         <div style={{ maxWidth: '1300px', margin: '0 auto' }}>
-          <div className="section-tag">Operational Presence</div>
           <h2 className="section-title">
             Head Office & Trade Hub
           </h2>

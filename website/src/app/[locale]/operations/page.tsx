@@ -99,13 +99,11 @@ export default function OperationsPage() {
   }
   .breadcrumb { display: flex; align-items: center; gap: 10px; font-family: var(--font-condensed); font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-bottom: 24px; }
   .breadcrumb a { color: var(--silver-light); text-decoration: none; }
-  .hero-eyebrow { font-family: var(--font-condensed); font-size: 12px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: var(--silver-light); display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
-  .hero-eyebrow::before { content: ''; display: block; width: 30px; height: 1px; background: var(--silver-light); }
   .hero-headline {
     font-family: var(--font-display); font-size: clamp(52px, 7.5vw, 110px);
     font-weight: 300; line-height: 0.95; color: var(--white); letter-spacing: -0.01em;
   }
-  .hero-headline em { font-style: italic; color: var(--silver-light); }
+  .hero-headline em { font-style: normal; color: var(--silver-light); }
   .hero-headline .line-2 { display: block; padding-left: clamp(60px, 8vw, 140px); }
   .hero-sub { font-size: 17px; font-weight: 300; line-height: 1.8; color: rgba(255,255,255,0.55); max-width: 540px; margin-top: 24px; }
   /* Stat band at bottom of hero */
@@ -134,7 +132,7 @@ export default function OperationsPage() {
   }
   .filter-btn.active { color: var(--dark); border-bottom-color: var(--dark); }
   .filter-btn:hover { color: var(--dark); }
-  .filter-count { font-size: 10px; background: rgba(0,0,0,0.05); border-radius: 99px; padding: 2px 7px; margin-left: 6px; color: var(--muted); }
+  .filter-count { font-size: 10px; background: rgba(0,0,0,0.05); border-radius: 0; padding: 2px 7px; margin-left: 6px; color: var(--muted); }
   .filter-btn.active .filter-count { background: rgba(0,0,0,0.1); color: var(--dark); }
 
   /* ── LOCATIONS GRID ── */
@@ -223,8 +221,6 @@ export default function OperationsPage() {
   .map-section { padding: 100px 60px; background: #f8f9fa; }
   .map-inner { max-width: 1300px; margin: 0 auto; }
   .map-header { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: end; margin-bottom: 48px; }
-  .section-tag { font-family: var(--font-condensed); font-size: 11px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
-  .section-tag::before { content: ''; display: block; width: 30px; height: 1px; background: var(--muted); }
   h2 { font-family: var(--font-display); font-size: clamp(32px, 4vw, 52px); font-weight: 700; color: var(--dark); line-height: 1.1; }
   h2 em { font-style: normal; color: var(--muted); }
   .map-container {

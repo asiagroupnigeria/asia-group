@@ -72,7 +72,7 @@ export default function WholesalePage() {
     text-shadow: 0 4px 20px rgba(0,0,0,0.8);
     text-transform: uppercase;
   }
-  .sub-hero-title em { font-style: italic; color: var(--silver-light); }
+  .sub-hero-title em { font-style: normal; color: var(--silver-light); }
   .sub-hero-desc {
     font-size: 17px; font-weight: 400; line-height: 1.85;
     color: #FFFFFF; max-width: 580px; margin-top: 24px;
@@ -82,18 +82,12 @@ export default function WholesalePage() {
   /* PRODUCTS */
   .products-section { padding: 120px 60px; background: var(--bg-card); }
   .products-inner { max-width: 1300px; margin: 0 auto; }
-  .section-tag {
-    font-family: var(--font-condensed); font-size: 11px; font-weight: 600;
-    letter-spacing: 0.3em; text-transform: uppercase; color: var(--text-muted);
-    display: flex; align-items: center; gap: 12px; margin-bottom: 20px;
-  }
-  .section-tag::before { content:''; display:block; width:30px; height:1px; background: var(--text-muted); }
   .section-title {
     font-family: var(--font-display); font-size: clamp(36px, 4vw, 56px);
     font-weight: 800; line-height: 1.1; color: var(--text-main); margin-bottom: 60px;
     text-transform: uppercase;
   }
-  .section-title em { font-style: italic; color: var(--text-muted); }
+  .section-title em { font-style: normal; color: var(--text-muted); }
   .products-grid {
     display: grid; grid-template-columns: repeat(3, 1fr);
     gap: 24px;
@@ -102,7 +96,7 @@ export default function WholesalePage() {
     background: var(--bg-main); padding: 44px 32px 36px;
     position: relative; overflow: hidden;
     border: 1px solid var(--border-color);
-    border-radius: var(--radius-sm, 4px);
+    border-radius: 0;
     display: flex; flex-direction: column;
     transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   }
@@ -136,7 +130,7 @@ export default function WholesalePage() {
     letter-spacing: 0.08em; text-transform: uppercase;
     color: var(--text-muted); border: 1px solid var(--border-color);
     background: rgba(255,255,255,0.03);
-    padding: 4px 10px; border-radius: 2px;
+    padding: 4px 10px; border-radius: 0;
   }
 
   /* LOGISTICS */
@@ -146,16 +140,14 @@ export default function WholesalePage() {
     aspect-ratio: 4/3; background: rgba(0,0,0,0.25);
     border: 1px solid rgba(255,255,255,0.15);
     display: flex; align-items: center; justify-content: center;
-    border-radius: 4px; overflow: hidden; position: relative;
+    border-radius: 0; overflow: hidden; position: relative;
     box-shadow: 0 20px 40px rgba(0,0,0,0.3);
   }
   .logistics-video {
     width: 100%; height: 100%; object-fit: cover;
   }
-  .logistics-content .section-tag { color: rgba(255,255,255,0.7); }
-  .logistics-content .section-tag::before { background: rgba(255,255,255,0.4); }
-  .logistics-content .section-title { color: var(--white); }
-  .logistics-list { margin-top: 32px; display: flex; flex-direction: column; gap: 0; border: 1px solid rgba(255,255,255,0.12); border-radius: 4px; overflow: hidden; }
+  .logistics-content .logistics-content .logistics-content .section-title { color: var(--white); }
+  .logistics-list { margin-top: 32px; display: flex; flex-direction: column; gap: 0; border: 1px solid rgba(255,255,255,0.12); border-radius: 0; overflow: hidden; }
   .logistics-item {
     display: flex; align-items: flex-start; gap: 20px; padding: 20px 24px;
     border-bottom: 1px solid rgba(255,255,255,0.08); background: rgba(0,0,0,0.15);
@@ -168,9 +160,7 @@ export default function WholesalePage() {
   /* PRINCIPALS */
   .principals-section { padding: 120px 60px; background: var(--bg-card); border-top: 1px solid var(--border-color); }
   .principals-inner { max-width: 1300px; margin: 0 auto; }
-  .principals-section .section-tag { color: var(--green-light, #4CAF50); }
-  .principals-section .section-tag::before { background: var(--green-light, #4CAF50); }
-  .principals-section .section-title { color: var(--text-main); }
+  .principals-section .principals-section .principals-section .section-title { color: var(--text-main); }
   .principals-grid {
     display: grid; grid-template-columns: repeat(4, 1fr);
     gap: 16px; margin-top: 60px;
@@ -178,7 +168,7 @@ export default function WholesalePage() {
   .principal-item {
     background: var(--bg-main); padding: 36px 24px;
     border: 1px solid var(--border-color);
-    border-radius: var(--radius-sm, 4px);
+    border-radius: 0;
     display: flex; align-items: center; justify-content: center;
     flex-direction: column; gap: 14px; transition: all 0.3s ease;
   }
@@ -217,7 +207,7 @@ export default function WholesalePage() {
     gap: 40px; flex-wrap: wrap;
   }
   .cta-band h2 { font-family: var(--font-display); font-size: clamp(32px, 4vw, 56px); font-weight: 800; color: var(--text-main); text-transform: uppercase; }
-  .cta-band h2 em { font-style: italic; color: var(--text-muted); }
+  .cta-band h2 em { font-style: normal; color: var(--text-muted); }
   .btn-primary {
     font-family: var(--font-condensed); font-size: 13px; font-weight: 600;
     letter-spacing: 0.15em; text-transform: uppercase; color: var(--white);
@@ -238,7 +228,7 @@ export default function WholesalePage() {
     font-family: var(--font-condensed); font-size: 12px; font-weight: 600;
     letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-main);
     background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border-color);
-    padding: 12px 28px; border-radius: 4px; text-decoration: none;
+    padding: 12px 28px; border-radius: 0; text-decoration: none;
     transition: all 0.25s ease;
   }
   .btn-locations:hover {

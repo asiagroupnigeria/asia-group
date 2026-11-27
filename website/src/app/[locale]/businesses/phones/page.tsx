@@ -26,11 +26,8 @@ export default function PhonesPage() {
   .sub-hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,10,0.65) 0%,rgba(10,10,10,0.15) 50%,transparent 100%);z-index:1;}
   .sub-hero-content{position:relative;z-index:2;padding:80px 60px;max-width:1300px;margin:0 auto;width:100%;}
   h1{font-family:var(--font-display);font-size:clamp(48px,6vw,88px);font-weight:800;line-height:1.0;color:var(--white);max-width:800px;text-transform:uppercase;text-shadow:0 4px 20px rgba(0,0,0,0.8);}
-  h1 em{font-style:italic;color:var(--silver-light);}
+  h1 em{font-style: normal;color:var(--silver-light);}
   .sub-hero-desc{font-size:17px;font-weight:400;line-height:1.85;color:#FFFFFF;max-width:580px;margin-top:24px;text-shadow:0 2px 10px rgba(0,0,0,0.85);}
-  .section-tag{font-family:var(--font-condensed);font-size:11px;font-weight:600;letter-spacing:0.3em;text-transform:uppercase;color:var(--text-muted);display:flex;align-items:center;gap:12px;margin-bottom:20px;}
-  .section-tag::before{content:'';display:block;width:30px;height:1px;background:var(--text-muted);}
-  
   /* OVERVIEW */
   section.pad{padding:120px 60px;}
   .inner{max-width:1300px;margin:0 auto;}
@@ -48,7 +45,7 @@ export default function PhonesPage() {
   
   /* PRODUCT CATEGORIES */
   .cats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px;}
-  .cat-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:0;padding:40px 32px;position:relative;overflow:hidden;transition:all .3s;display:flex;flex-direction:column;}
+  .cat-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius: 0;padding:40px 32px;position:relative;overflow:hidden;transition:all .3s;display:flex;flex-direction:column;}
   .cat-card:hover{background:rgba(255,255,255,0.06);transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,0.3);border-color:rgba(76,175,80,0.4);}
   .cat-icon{font-size:32px;margin-bottom:18px;display:block;color:var(--green-bright, #4CAF50);}
   .cat-name{font-family:var(--font-condensed);font-size:18px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;color:#FFFFFF;margin-bottom:8px;}
@@ -61,7 +58,7 @@ export default function PhonesPage() {
   .why-inner{max-width:1300px;margin:0 auto;}
   .why-section h2{font-family:var(--font-display);font-size:clamp(32px,4vw,52px);font-weight:800;color:#FFFFFF !important;line-height:1.1;margin-bottom:16px;text-transform:uppercase;}
   .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px;}
-  .why-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:0;padding:40px 32px;transition:all .3s;}
+  .why-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius: 0;padding:40px 32px;transition:all .3s;}
   .why-card:hover{background:rgba(255,255,255,0.06);transform:translateY(-4px);border-color:rgba(76,175,80,0.4);}
   .why-num{font-family:var(--font-condensed);font-size:12px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:var(--green-bright, #4CAF50);margin-bottom:12px;}
   .why-title{font-family:var(--font-condensed);font-size:18px;font-weight:700;letter-spacing:0.05em;color:#FFFFFF;margin-bottom:10px;text-transform:uppercase;}
@@ -71,7 +68,7 @@ export default function PhonesPage() {
   .stockists-section{padding:120px 60px;background:var(--bg-main);border-top:1px solid var(--border-color);}
   .stockists-section h2{font-family:var(--font-display);font-size:clamp(32px,4vw,52px);font-weight:800;color:var(--text-main);line-height:1.1;margin-bottom:16px;text-transform:uppercase;}
   .stockist-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px;}
-  .stockist-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:0;padding:36px 28px;transition:all .3s;}
+  .stockist-card{background:var(--bg-card);border:1px solid var(--border-color);border-radius: 0;padding:36px 28px;transition:all .3s;}
   .stockist-card:hover{background:var(--bg-muted);transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,0.15);border-color:rgba(76,175,80,0.4);}
   .st-icon{font-size:28px;margin-bottom:16px;color:var(--green-bright, #4CAF50);}
   .st-name{font-family:var(--font-condensed);font-size:16px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--text-main);margin-bottom:8px;}

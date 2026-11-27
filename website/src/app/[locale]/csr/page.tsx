@@ -44,10 +44,8 @@ export default function CSRPage() {
   .hero-content { position: relative; z-index: 2; padding: 0 60px 80px; max-width: 1300px; margin: 0 auto; width: 100%; }
   .breadcrumb { display: flex; align-items: center; gap: 10px; font-family: var(--font-condensed); font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); margin-bottom: 24px; }
   .breadcrumb a { color: var(--gold-light); text-decoration: none; }
-  .hero-eyebrow { font-family: var(--font-condensed); font-size: 12px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: var(--silver-light); display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
-  .hero-eyebrow::before { content: ''; display: block; width: 30px; height: 1px; background: var(--silver-light); }
   .hero-headline { font-family: var(--font-display); font-size: clamp(52px, 7vw, 96px); font-weight: 300; line-height: 1.0; color: var(--white); }
-  .hero-headline em { font-style: italic; color: var(--silver-light); }
+  .hero-headline em { font-style: normal; color: var(--silver-light); }
   .hero-sub { font-size: 17px; font-weight: 300; line-height: 1.8; color: rgba(255,255,255,0.6); max-width: 560px; margin-top: 24px; }
   /* Rolling meal counter */
   .meal-counter-wrap { display: flex; align-items: baseline; gap: 14px; margin-top: 40px; }
@@ -64,15 +62,13 @@ export default function CSRPage() {
   /* ── PHILOSOPHY ── */
   .philosophy-section { padding: 120px 60px; background: var(--dark-2); }
   .philosophy-inner { max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 100px; align-items: center; }
-  .section-tag { font-family: var(--font-condensed); font-size: 11px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: var(--silver-light); display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
-  .section-tag::before { content: ''; display: block; width: 30px; height: 1px; background: var(--silver-light); }
   h2 { font-family: var(--font-display); font-size: clamp(32px, 4vw, 52px); font-weight: 300; color: var(--white); line-height: 1.1; }
-  h2 em { font-style: italic; color: var(--gold-light); }
+  h2 em { font-style: normal; color: var(--gold-light); }
   .body-text { font-size: 15px; font-weight: 300; line-height: 1.85; color: rgba(255,255,255,0.55); }
   .body-text p + p { margin-top: 16px; }
-  .phil-quote { font-family: var(--font-display); font-size: clamp(20px, 2.5vw, 28px); font-weight: 400; font-style: italic; color: rgba(255,255,255,0.85); line-height: 1.5; border-left: 3px solid var(--silver-light); padding-left: 28px; margin: 32px 0; }
+  .phil-quote { font-family: var(--font-display); font-size: clamp(20px, 2.5vw, 28px); font-weight: 400; font-style: normal; color: rgba(255,255,255,0.85); line-height: 1.5; border-left: 3px solid var(--silver-light); padding-left: 28px; margin: 32px 0; }
   .ceo-sig { display: flex; align-items: center; gap: 16px; margin-top: 32px; }
-  .ceo-avatar { width: 56px; height: 56px; border-radius: 50%; background: var(--green); border: 2px solid var(--silver-light); display: flex; align-items: center; justify-content: center; font-family: var(--font-condensed); font-size: 18px; font-weight: 700; color: var(--silver-light); flex-shrink: 0;
+  .ceo-avatar { width: 56px; height: 56px; border-radius: 0; background: var(--green); border: 2px solid var(--silver-light); display: flex; align-items: center; justify-content: center; font-family: var(--font-condensed); font-size: 18px; font-weight: 700; color: var(--silver-light); flex-shrink: 0;
     /* MEDIA: Replace with <img src="../media/leadership/ceo-thumb.jpg" style="width:56px;height:56px;border-radius:50%;object-fit:cover;"> */ }
   .ceo-sig-name { font-family: var(--font-condensed); font-size: 14px; font-weight: 600; letter-spacing: 0.05em; color: var(--white); }
   .ceo-sig-title { font-size: 12px; color: var(--muted); margin-top: 3px; }
@@ -97,9 +93,7 @@ export default function CSRPage() {
   }
   .meals-photo-placeholder { font-family: var(--font-condensed); font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.2); text-align: center; padding: 40px; }
   .meals-content-side { padding: 80px 60px; display: flex; flex-direction: column; justify-content: center; }
-  .meals-content-side .section-tag { color: rgba(255,255,255,0.6); }
-  .meals-content-side .section-tag::before { background: rgba(255,255,255,0.3); }
-  .meals-content-side h2 { color: var(--white); }
+  .meals-content-side .meals-content-side .meals-content-side h2 { color: var(--white); }
   .meals-content-side .body-text { color: rgba(255,255,255,0.65); }
   .meals-timeline { margin-top: 40px; display: flex; flex-direction: column; gap: 0; border: 1px solid rgba(255,255,255,0.15); }
   .meal-event { display: flex; gap: 20px; padding: 20px 24px; border-bottom: 1px solid rgba(255,255,255,0.08); background: rgba(0,0,0,0.15); }
@@ -167,9 +161,9 @@ export default function CSRPage() {
   .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: rgba(255,255,255,0.04); margin-top: 60px; }
   .testimonial-card { background: var(--dark-2); padding: 40px 32px; }
   .testimonial-quote-mark { font-family: var(--font-display); font-size: 80px; font-weight: 600; color: rgba(212,172,13,0.2); line-height: 0.7; margin-bottom: 20px; }
-  .testimonial-quote { font-family: var(--font-display); font-size: clamp(16px, 1.8vw, 20px); font-weight: 400; font-style: italic; color: rgba(255,255,255,0.8); line-height: 1.6; margin-bottom: 28px; }
+  .testimonial-quote { font-family: var(--font-display); font-size: clamp(16px, 1.8vw, 20px); font-weight: 400; font-style: normal; color: rgba(255,255,255,0.8); line-height: 1.6; margin-bottom: 28px; }
   .testimonial-person { display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.06); }
-  .testimonial-avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--dark-3); border: 1px solid rgba(255,255,255,0.1); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font-condensed); font-size: 14px; font-weight: 700; color: var(--muted);
+  .testimonial-avatar { width: 48px; height: 48px; border-radius: 0; background: var(--dark-3); border: 1px solid rgba(255,255,255,0.1); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font-condensed); font-size: 14px; font-weight: 700; color: var(--muted);
     /* MEDIA: Testimonial person portrait — ../media/csr/testimonial-[n]-thumb.jpg */ }
   .testimonial-name { font-family: var(--font-condensed); font-size: 13px; font-weight: 700; letter-spacing: 0.05em; color: var(--white); }
   .testimonial-role { font-size: 12px; color: var(--muted); margin-top: 3px; }

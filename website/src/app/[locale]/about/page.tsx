@@ -82,7 +82,7 @@ export default function AboutPage() {
   .founder-title { font-family: var(--font-condensed); font-size: 13px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--silver-light); margin-bottom: 32px; }
   .founder-bio { font-size: 16px; font-weight: 300; line-height: 1.9; color: rgba(255,255,255,0.6); }
   .founder-quote {
-    font-family: var(--font-display); font-size: 22px; font-weight: 400; font-style: italic;
+    font-family: var(--font-display); font-size: 22px; font-weight: 400; font-style: normal;
     color: rgba(255,255,255,0.85); line-height: 1.5;
     border-left: 3px solid var(--silver-light); padding-left: 24px; margin: 32px 0;
   }
@@ -126,7 +126,7 @@ export default function AboutPage() {
   .board-inner { max-width: 1300px; margin: 0 auto; }
   .board-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; background: rgba(255,255,255,0.04); margin-top: 60px; }
   .board-card { background: var(--dark-2); padding: 32px 28px 28px; }
-  .board-avatar { width: 64px; height: 64px; border-radius: 50%;
+  .board-avatar { width: 64px; height: 64px; border-radius: 0;
     /* MEDIA: Board member headshot (circular) — File: media/leadership/board-[name].jpg */
     background: var(--dark-3); border: 2px solid rgba(255,255,255,0.08);
     display: flex; align-items: center; justify-content: center; margin-bottom: 20px;
@@ -140,7 +140,7 @@ export default function AboutPage() {
   .cta-band { padding: 100px 60px; background: var(--green); }
   .cta-band-inner { max-width: 1300px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
   .cta-band h2 { font-family: var(--font-display); font-size: clamp(32px, 4vw, 56px); font-weight: 700; color: var(--white); }
-  .cta-band h2 em { font-style: italic; color: var(--silver-light); }
+  .cta-band h2 em { font-style: normal; color: var(--silver-light); }
   .btn-primary { font-family:var(--font-condensed); font-size:13px; font-weight:600; letter-spacing:0.15em; text-transform:uppercase; color:var(--dark); background:var(--silver-light); padding:18px 48px; text-decoration:none; display:inline-block; white-space:nowrap; transition: background 0.2s; }
   .btn-primary:hover { background: var(--white); }
 
