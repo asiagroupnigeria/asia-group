@@ -29,6 +29,7 @@ export function SubsidiariesGrid({ businesses }: SubsidiariesGridProps) {
     beverages: '#42A5F5',
     cosmetics: '#CE93D8',
     phones: '#4FC3F7',
+    agriculture: '#66BB6A',
   };
 
   return (

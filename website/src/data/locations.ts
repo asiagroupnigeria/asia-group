@@ -281,5 +281,19 @@ export const locations: LocationData[] = [
       "titleAndPhone": "Manager | +234 70 303 20094"
     },
     "products": "[ Description — TBD ]"
+  },
+  {
+    "id": "20",
+    "subsidiaryId": "agriculture",
+    "subsidiaryName": "Asia Agricultural Products & Multi-Trade",
+    "image": "/media/asia-agri/hero.jpg",
+    "name": "Asia Agricultural Products & Multi Trade Co. Ltd.",
+    "role": "Head Office & Agro-Commodity Export Center",
+    "address": "No. 46, Niger Street, Fagge Local Government, Kano State, Nigeria",
+    "manager": {
+      "name": "Alhaji Abdullahi Sani Maikano",
+      "titleAndPhone": "General Manager | +234 80 363 40114"
+    },
+    "products": "Hibiscus, Sesame Seeds, Ginger, Soybeans, Cashew Nuts, Baobab Powder, Charcoal, Livestock & Export Commodities"
   }
 ];

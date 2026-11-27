@@ -119,7 +119,7 @@ export default async function Home() {
         <div className="inner grid-2 grid-2--end section-header-gap">
           <div>
             <h2 className="section-title">
-              Six Pillars of a<br />Diversified Empire
+              Seven Pillars of a<br />Diversified Empire
             </h2>
           </div>
           <div>

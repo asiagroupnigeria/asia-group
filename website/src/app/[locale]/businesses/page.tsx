@@ -29,6 +29,7 @@ export default async function BusinessesPage() {
     beverages: '#42A5F5',
     cosmetics: '#CE93D8',
     phones: '#4FC3F7',
+    agriculture: '#66BB6A',
   };
 
   return (
@@ -40,7 +41,7 @@ export default async function BusinessesPage() {
         <div className="page-header__watermark" aria-hidden="true">BUSINESSES</div>
         <div className="inner">
           <h1 className="display-title" style={{ textTransform: 'uppercase', fontWeight: 800 }}>
-            Six Pillars of a<br />Diversified Empire
+            Seven Pillars of a<br />Diversified Empire
           </h1>
           <p className="page-header__desc">
             Each subsidiary leads its sector. Together they form the most vertically diversified distribution and commerce group in Northern Nigeria — and one of the largest on the continent.

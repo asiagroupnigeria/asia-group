@@ -33,6 +33,7 @@ export function Header() {
     { name: 'Asia Cosmetics', href: '/businesses/cosmetics' },
     { name: 'Asia Pharmaceuticals', href: '/businesses/pharmaceuticals' },
     { name: 'Asia Phones & Accessories', href: '/businesses/phones' },
+    { name: 'Asia Agricultural Products & Multi-Trade', href: '/businesses/agriculture' },
   ];
 
   const pathname = usePathname();

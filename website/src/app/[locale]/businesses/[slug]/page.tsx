@@ -9,6 +9,7 @@ const businessData = {
   'automobiles': { title: 'Automobiles', metric: '24/7', metricLabel: 'Support' },
   'cosmetics': { title: 'Cosmetics', metric: '50+', metricLabel: 'Product Lines' },
   'telecom': { title: 'Phones & Accessories', metric: '10M+', metricLabel: 'Devices Sold' },
+  'agriculture': { title: 'Asia Agricultural Products & Multi-Trade', metric: '18t / Container', metricLabel: 'Export Capacity' },
 };
 
 export default async function BusinessMicrosite({ params }: { params: Promise<{ slug: string }> }) {
